@@ -10,6 +10,7 @@ Curios/Necklace
 
 #### Collar Charms
 You can add three shapes of two "colours" of charm, or pendant, to the collar.
+![image](./images/collar_variants.gif)
 
 ##### Gold / Silver
 - Ring
