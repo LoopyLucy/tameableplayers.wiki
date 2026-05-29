@@ -4,7 +4,7 @@
 
 ### Collar
 This item is the core of the mod, most logic for the mod checks to make sure that a specific player is wearing a collar in order for it to work, this is to make sure that the player consents to the actions that can be performed on them.
-![image](./images/collar.png)
+![image](./images/collar.png =200px)
 
 #### Slot
 Curios/Necklace
