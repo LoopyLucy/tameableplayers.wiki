@@ -43,5 +43,4 @@ Curios/Head
 A simple weapon with extended range and an alarming sound effect. <br><img src="./images/whip.png" width="250px"/>
 
 ## Blocks
-### Pet Bed
-<br><img src="./images/pet_bed.gif" width="250px"/>
+### Pet Bed<br><img src="./images/pet_bed.gif" width="250px"/>
